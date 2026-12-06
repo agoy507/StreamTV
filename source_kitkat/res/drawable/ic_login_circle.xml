@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#ff19a8e5" />
+        </shape>
+    </item>
+    <item android:gravity="center">
+        <inset android:drawable="@drawable/ic_login" android:insetLeft="14.0dp" android:insetRight="14.0dp" android:insetTop="14.0dp" android:insetBottom="14.0dp" />
+    </item>
+</layer-list>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/btn_background_padding" android:top="@dimen/btn_background_padding" android:right="@dimen/btn_background_padding" android:bottom="@dimen/btn_background_padding">
+        <selector>
+            <item android:state_enabled="false">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/btn_focused" />
+                    <stroke android:width="1.0dp" android:color="#40ffffff" />
+                    <corners android:radius="@dimen/btn_category_corner_radius" />
+                </shape>
+            </item>
+            <item android:state_enabled="true" android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/btn_pressed" />
+                    <corners android:radius="@dimen/btn_category_corner_radius" />
+                </shape>
+            </item>
+            <item android:state_focused="true" android:state_enabled="true">
+                <layer-list>
+                    <item>
+                        <shape android:shape="rectangle">
+                            <solid android:color="@color/btn_focused" />
+                            <stroke android:width="1.0dp" android:color="#40ffffff" />
+                            <corners android:radius="@dimen/btn_category_corner_radius" />
+                        </shape>
+                    </item>
+                    <item android:left="@dimen/btn_category_frame_padding" android:top="@dimen/btn_category_frame_padding" android:right="@dimen/btn_category_frame_padding" android:bottom="@dimen/btn_category_frame_padding">
+                        <shape android:shape="rectangle">
+                            <solid android:color="@color/btn_default" />
+                            <corners android:radius="@dimen/btn_category_corner_radius" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item android:state_enabled="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="#1affffff" />
+                    <stroke android:width="1.0dp" android:color="#40ffffff" />
+                    <corners android:radius="@dimen/btn_category_corner_radius" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</layer-list>

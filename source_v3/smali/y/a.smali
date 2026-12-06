@@ -1,0 +1,110 @@
+.class public final Ly/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:[I
+
+.field public static final b:[I
+
+.field public static final c:[I
+
+.field public static final d:[I
+
+.field public static final e:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    const v0, 0x101031f
+
+    const v1, 0x7f040032
+
+    const v2, 0x10101a5
+
+    filled-new-array {v2, v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Ly/a;->a:[I
+
+    const/4 v0, 0x7
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_0
+
+    sput-object v0, Ly/a;->b:[I
+
+    const/16 v0, 0xa
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_1
+
+    sput-object v0, Ly/a;->c:[I
+
+    const/16 v0, 0xc
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_2
+
+    sput-object v0, Ly/a;->d:[I
+
+    const v0, 0x1010514
+
+    filled-new-array {v2, v0}, [I
+
+    move-result-object v0
+
+    sput-object v0, Ly/a;->e:[I
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        0x7f0401a3
+        0x7f0401a4
+        0x7f0401a5
+        0x7f0401a6
+        0x7f0401a7
+        0x7f0401a8
+        0x7f0401a9
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x1010532
+        0x1010533
+        0x101053f
+        0x101056f
+        0x1010570
+        0x7f0401a1
+        0x7f0401aa
+        0x7f0401ab
+        0x7f0401ac
+        0x7f040434
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x101019d
+        0x101019e
+        0x10101a1
+        0x10101a2
+        0x10101a3
+        0x10101a4
+        0x1010201
+        0x101020b
+        0x1010510
+        0x1010511
+        0x1010512
+        0x1010513
+    .end array-data
+.end method

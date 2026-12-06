@@ -1,0 +1,1537 @@
+[
+  {
+    "id": "0x7f110000",
+    "key": "idtv_go",
+    "value": "Navigate home"
+  },
+  {
+    "id": "0x7f110001",
+    "key": "idtv_go",
+    "value": "Navigate up"
+  },
+  {
+    "id": "0x7f110002",
+    "key": "idtv_go",
+    "value": "More options"
+  },
+  {
+    "id": "0x7f110003",
+    "key": "idtv_go",
+    "value": "Done"
+  },
+  {
+    "id": "0x7f110004",
+    "key": "idtv_go",
+    "value": "See all"
+  },
+  {
+    "id": "0x7f110005",
+    "key": "idtv_go",
+    "value": "Choose an app"
+  },
+  {
+    "id": "0x7f110006",
+    "key": "idtv_go",
+    "value": "OFF"
+  },
+  {
+    "id": "0x7f110007",
+    "key": "idtv_go",
+    "value": "ON"
+  },
+  {
+    "id": "0x7f110008",
+    "key": "idtv_go",
+    "value": "Alt+"
+  },
+  {
+    "id": "0x7f110009",
+    "key": "idtv_go",
+    "value": "Ctrl+"
+  },
+  {
+    "id": "0x7f11000a",
+    "key": "idtv_go",
+    "value": "delete"
+  },
+  {
+    "id": "0x7f11000b",
+    "key": "idtv_go",
+    "value": "enter"
+  },
+  {
+    "id": "0x7f11000c",
+    "key": "idtv_go",
+    "value": "Function+"
+  },
+  {
+    "id": "0x7f11000d",
+    "key": "idtv_go",
+    "value": "Meta+"
+  },
+  {
+    "id": "0x7f11000e",
+    "key": "idtv_go",
+    "value": "Shift+"
+  },
+  {
+    "id": "0x7f11000f",
+    "key": "idtv_go",
+    "value": "space"
+  },
+  {
+    "id": "0x7f110010",
+    "key": "idtv_go",
+    "value": "Sym+"
+  },
+  {
+    "id": "0x7f110011",
+    "key": "idtv_go",
+    "value": "Menu+"
+  },
+  {
+    "id": "0x7f110012",
+    "key": "idtv_go",
+    "value": "Search…"
+  },
+  {
+    "id": "0x7f110013",
+    "key": "idtv_go",
+    "value": "Clear query"
+  },
+  {
+    "id": "0x7f110014",
+    "key": "idtv_go",
+    "value": "Search query"
+  },
+  {
+    "id": "0x7f110015",
+    "key": "idtv_go",
+    "value": "Search"
+  },
+  {
+    "id": "0x7f110016",
+    "key": "idtv_go",
+    "value": "Submit query"
+  },
+  {
+    "id": "0x7f110017",
+    "key": "idtv_go",
+    "value": "Voice search"
+  },
+  {
+    "id": "0x7f110018",
+    "key": "idtv_go",
+    "value": "Share with"
+  },
+  {
+    "id": "0x7f110019",
+    "key": "idtv_go",
+    "value": "Share with %s"
+  },
+  {
+    "id": "0x7f11001a",
+    "key": "idtv_go",
+    "value": "Collapse"
+  },
+  {
+    "id": "0x7f11001b",
+    "key": "idtv_go",
+    "value": "%s has been added into Favorite"
+  },
+  {
+    "id": "0x7f11001c",
+    "key": "idtv_go",
+    "value": "For those who bought this app, please ask the seller to refund your money. This app is FREE!!!\n \n-- -- -- --\nBagi anda yang memb"
+  },
+  {
+    "id": "0x7f11001d",
+    "key": "idtv_go",
+    "value": "Update"
+  },
+  {
+    "id": "0x7f11001e",
+    "key": "idtv_go",
+    "value": "Gagal Mendeteksi Playlist"
+  },
+  {
+    "id": "0x7f11001f",
+    "key": "idtv_go",
+    "value": "%s is already in Favorite"
+  },
+  {
+    "id": "0x7f110020",
+    "key": "idtv_go",
+    "value": "https://google.com"
+  },
+  {
+    "id": "0x7f110021",
+    "key": "idtv_go",
+    "value": "Gvision Kitkat TV"
+  },
+  {
+    "id": "0x7f110022",
+    "key": "idtv_go",
+    "value": "xciptv"
+  },
+  {
+    "id": "0x7f110023",
+    "key": "idtv_go",
+    "value": "xciptv"
+  },
+  {
+    "id": "0x7f110024",
+    "key": "idtv_go",
+    "value": "Gvision Kitkat TV"
+  },
+  {
+    "id": "0x7f110025",
+    "key": "idtv_go",
+    "value": "com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior"
+  },
+  {
+    "id": "0x7f110026",
+    "key": "idtv_go",
+    "value": "No more categories below"
+  },
+  {
+    "id": "0x7f110027",
+    "key": "idtv_go",
+    "value": "com.google.android.material.bottomsheet.BottomSheetBehavior"
+  },
+  {
+    "id": "0x7f110028",
+    "key": "idtv_go",
+    "value": "Expand halfway"
+  },
+  {
+    "id": "0x7f110029",
+    "key": "idtv_go",
+    "value": "Close"
+  },
+  {
+    "id": "0x7f11002a",
+    "key": "idtv_go",
+    "value": "Next Channel"
+  },
+  {
+    "id": "0x7f11002b",
+    "key": "idtv_go",
+    "value": "Retry"
+  },
+  {
+    "id": "0x7f11002c",
+    "key": "idtv_go",
+    "value": "Retry (%d)"
+  },
+  {
+    "id": "0x7f11002d",
+    "key": "idtv_go",
+    "value": "Grup WhatsApp"
+  },
+  {
+    "id": "0x7f11002e",
+    "key": "idtv_go",
+    "value": "Facebook"
+  },
+  {
+    "id": "0x7f11002f",
+    "key": "idtv_go",
+    "value": "Cancel"
+  },
+  {
+    "id": "0x7f110030",
+    "key": "idtv_go",
+    "value": "Characters entered %1$d of %2$d"
+  },
+  {
+    "id": "0x7f110031",
+    "key": "idtv_go",
+    "value": "Character limit exceeded %1$d of %2$d"
+  },
+  {
+    "id": "0x7f110032",
+    "key": "idtv_go",
+    "value": "%1$d/%2$d"
+  },
+  {
+    "id": "0x7f110033",
+    "key": "idtv_go",
+    "value": "checking url…"
+  },
+  {
+    "id": "0x7f110034",
+    "key": "idtv_go",
+    "value": "Chip text"
+  },
+  {
+    "id": "0x7f110035",
+    "key": "idtv_go",
+    "value": "Select"
+  },
+  {
+    "id": "0x7f110036",
+    "key": "idtv_go",
+    "value": "Clear text"
+  },
+  {
+    "id": "0x7f110037",
+    "key": "idtv_go",
+    "value": "Enable"
+  },
+  {
+    "id": "0x7f110038",
+    "key": "idtv_go",
+    "value": "%1$s won't work unless you enable Google Play services."
+  },
+  {
+    "id": "0x7f110039",
+    "key": "idtv_go",
+    "value": "Enable Google Play services"
+  },
+  {
+    "id": "0x7f11003a",
+    "key": "idtv_go",
+    "value": "Install"
+  },
+  {
+    "id": "0x7f11003b",
+    "key": "idtv_go",
+    "value": "%1$s won't run without Google Play services, which are missing from your device."
+  },
+  {
+    "id": "0x7f11003c",
+    "key": "idtv_go",
+    "value": "Get Google Play services"
+  },
+  {
+    "id": "0x7f11003d",
+    "key": "idtv_go",
+    "value": "Google Play services availability"
+  },
+  {
+    "id": "0x7f11003e",
+    "key": "idtv_go",
+    "value": "Google Play services error"
+  },
+  {
+    "id": "0x7f11003f",
+    "key": "idtv_go",
+    "value": "%1$s is having trouble with Google Play services. Please try again."
+  },
+  {
+    "id": "0x7f110040",
+    "key": "idtv_go",
+    "value": "%1$s won't run without Google Play services, which are not supported by your device."
+  },
+  {
+    "id": "0x7f110041",
+    "key": "idtv_go",
+    "value": "Update"
+  },
+  {
+    "id": "0x7f110042",
+    "key": "idtv_go",
+    "value": "%1$s won't run unless you update Google Play services."
+  },
+  {
+    "id": "0x7f110043",
+    "key": "idtv_go",
+    "value": "Update Google Play services"
+  },
+  {
+    "id": "0x7f110044",
+    "key": "idtv_go",
+    "value": "%1$s won't run without Google Play services, which are currently updating."
+  },
+  {
+    "id": "0x7f110045",
+    "key": "idtv_go",
+    "value": "New version of Google Play services needed. It will update itself shortly."
+  },
+  {
+    "id": "0x7f110046",
+    "key": "idtv_go",
+    "value": "Open on phone"
+  },
+  {
+    "id": "0x7f110047",
+    "key": "idtv_go",
+    "value": "Sign in"
+  },
+  {
+    "id": "0x7f110048",
+    "key": "idtv_go",
+    "value": "Sign in with Google"
+  },
+  {
+    "id": "0x7f110049",
+    "key": "idtv_go",
+    "value": "Copy"
+  },
+  {
+    "id": "0x7f11004a",
+    "key": "idtv_go",
+    "value": "/sdcard"
+  },
+  {
+    "id": "0x7f11004b",
+    "key": "idtv_go",
+    "value": "LIVE_CHANNEL"
+  },
+  {
+    "id": "0x7f11004c",
+    "key": "idtv_go",
+    "value": "VOD_WEST"
+  },
+  {
+    "id": "0x7f11004d",
+    "key": "idtv_go",
+    "value": "LIVE_CHANNEL_KIDS"
+  },
+  {
+    "id": "0x7f11004e",
+    "key": "idtv_go",
+    "value": "LIVE_CHANNEL_SPORT"
+  },
+  {
+    "id": "0x7f11004f",
+    "key": "idtv_go",
+    "value": "VOD_INDO"
+  },
+  {
+    "id": "0x7f110050",
+    "key": "idtv_go",
+    "value": "VOD_CHINA"
+  },
+  {
+    "id": "0x7f110051",
+    "key": "idtv_go",
+    "value": "VOD_KOREA"
+  },
+  {
+    "id": "0x7f110052",
+    "key": "idtv_go",
+    "value": "VOD_JAPAN"
+  },
+  {
+    "id": "0x7f110053",
+    "key": "idtv_go",
+    "value": "VOD_KIDS"
+  },
+  {
+    "id": "0x7f110054",
+    "key": "idtv_go",
+    "value": "VOD_SERIES"
+  },
+  {
+    "id": "0x7f110055",
+    "key": "idtv_go",
+    "value": "LIVE_CHANNEL_CHINA"
+  },
+  {
+    "id": "0x7f110056",
+    "key": "idtv_go",
+    "value": "LIVE_CHANNEL_MUSIC"
+  },
+  {
+    "id": "0x7f110057",
+    "key": "idtv_go",
+    "value": "Your device does not support DRM %s!"
+  },
+  {
+    "id": "0x7f110059",
+    "key": "idtv_go",
+    "value": "Use cache"
+  },
+  {
+    "id": "0x7f11005a",
+    "key": "idtv_go",
+    "value": "Download APK"
+  },
+  {
+    "id": "0x7f11005b",
+    "key": "idtv_go",
+    "value": "Ignore"
+  },
+  {
+    "id": "0x7f11005c",
+    "key": "idtv_go",
+    "value": "Try again"
+  },
+  {
+    "id": "0x7f11005d",
+    "key": "idtv_go",
+    "value": "Directory cannot be accessed"
+  },
+  {
+    "id": "0x7f11005e",
+    "key": "idtv_go",
+    "value": "Error"
+  },
+  {
+    "id": "0x7f11005f",
+    "key": "idtv_go",
+    "value": "Media includes %s tracks, but none are playable by this device"
+  },
+  {
+    "id": "0x7f110060",
+    "key": "idtv_go",
+    "value": "Enable subtitles"
+  },
+  {
+    "id": "0x7f110061",
+    "key": "idtv_go",
+    "value": "Disable subtitles"
+  },
+  {
+    "id": "0x7f110062",
+    "key": "idtv_go",
+    "value": "%1$.2fx"
+  },
+  {
+    "id": "0x7f110063",
+    "key": "idtv_go",
+    "value": "Fast forward"
+  },
+  {
+    "id": "0x7f110064",
+    "key": "idtv_go",
+    "value": "Enter fullscreen"
+  },
+  {
+    "id": "0x7f110065",
+    "key": "idtv_go",
+    "value": "Exit fullscreen"
+  },
+  {
+    "id": "0x7f110066",
+    "key": "idtv_go",
+    "value": "Hide player controls"
+  },
+  {
+    "id": "0x7f110067",
+    "key": "idtv_go",
+    "value": "Next"
+  },
+  {
+    "id": "0x7f110068",
+    "key": "idtv_go",
+    "value": "Hide additional settings"
+  },
+  {
+    "id": "0x7f110069",
+    "key": "idtv_go",
+    "value": "Show additional settings"
+  },
+  {
+    "id": "0x7f11006a",
+    "key": "idtv_go",
+    "value": "Pause"
+  },
+  {
+    "id": "0x7f11006b",
+    "key": "idtv_go",
+    "value": "Play"
+  },
+  {
+    "id": "0x7f11006c",
+    "key": "idtv_go",
+    "value": "Speed"
+  },
+  {
+    "id": "0x7f11006d",
+    "key": "idtv_go",
+    "value": "Normal"
+  },
+  {
+    "id": "0x7f11006e",
+    "key": "idtv_go",
+    "value": "Previous"
+  },
+  {
+    "id": "0x7f11006f",
+    "key": "idtv_go",
+    "value": "Repeat all"
+  },
+  {
+    "id": "0x7f110070",
+    "key": "idtv_go",
+    "value": "Repeat none"
+  },
+  {
+    "id": "0x7f110071",
+    "key": "idtv_go",
+    "value": "Repeat one"
+  },
+  {
+    "id": "0x7f110072",
+    "key": "idtv_go",
+    "value": "Rewind"
+  },
+  {
+    "id": "0x7f110073",
+    "key": "idtv_go",
+    "value": "Playback progress"
+  },
+  {
+    "id": "0x7f110074",
+    "key": "idtv_go",
+    "value": "Settings"
+  },
+  {
+    "id": "0x7f110075",
+    "key": "idtv_go",
+    "value": "Show player controls"
+  },
+  {
+    "id": "0x7f110076",
+    "key": "idtv_go",
+    "value": "Shuffle off"
+  },
+  {
+    "id": "0x7f110077",
+    "key": "idtv_go",
+    "value": "Shuffle on"
+  },
+  {
+    "id": "0x7f110078",
+    "key": "idtv_go",
+    "value": "Stop"
+  },
+  {
+    "id": "0x7f110079",
+    "key": "idtv_go",
+    "value": "00:00:00"
+  },
+  {
+    "id": "0x7f11007a",
+    "key": "idtv_go",
+    "value": "VR mode"
+  },
+  {
+    "id": "0x7f11007b",
+    "key": "idtv_go",
+    "value": "Download completed"
+  },
+  {
+    "id": "0x7f11007c",
+    "key": "idtv_go",
+    "value": "Download"
+  },
+  {
+    "id": "0x7f11007d",
+    "key": "idtv_go",
+    "value": "Downloading"
+  },
+  {
+    "id": "0x7f11007e",
+    "key": "idtv_go",
+    "value": "Download failed"
+  },
+  {
+    "id": "0x7f11007f",
+    "key": "idtv_go",
+    "value": "Downloads"
+  },
+  {
+    "id": "0x7f110080",
+    "key": "idtv_go",
+    "value": "Removing downloads"
+  },
+  {
+    "id": "0x7f110081",
+    "key": "idtv_go",
+    "value": "%1$s, %2$s"
+  },
+  {
+    "id": "0x7f110082",
+    "key": "idtv_go",
+    "value": "%1$.2f Mbps"
+  },
+  {
+    "id": "0x7f110083",
+    "key": "idtv_go",
+    "value": "Mono"
+  },
+  {
+    "id": "0x7f110084",
+    "key": "idtv_go",
+    "value": "%1$d × %2$d"
+  },
+  {
+    "id": "0x7f110085",
+    "key": "idtv_go",
+    "value": "Alternate"
+  },
+  {
+    "id": "0x7f110086",
+    "key": "idtv_go",
+    "value": "CC"
+  },
+  {
+    "id": "0x7f110087",
+    "key": "idtv_go",
+    "value": "Commentary"
+  },
+  {
+    "id": "0x7f110088",
+    "key": "idtv_go",
+    "value": "Supplementary"
+  },
+  {
+    "id": "0x7f110089",
+    "key": "idtv_go",
+    "value": "Auto"
+  },
+  {
+    "id": "0x7f11008a",
+    "key": "idtv_go",
+    "value": "None"
+  },
+  {
+    "id": "0x7f11008b",
+    "key": "idtv_go",
+    "value": "Audio"
+  },
+  {
+    "id": "0x7f11008c",
+    "key": "idtv_go",
+    "value": "Text"
+  },
+  {
+    "id": "0x7f11008d",
+    "key": "idtv_go",
+    "value": "Video"
+  },
+  {
+    "id": "0x7f11008e",
+    "key": "idtv_go",
+    "value": "Stereo"
+  },
+  {
+    "id": "0x7f11008f",
+    "key": "idtv_go",
+    "value": "Surround sound"
+  },
+  {
+    "id": "0x7f110090",
+    "key": "idtv_go",
+    "value": "5.1 surround sound"
+  },
+  {
+    "id": "0x7f110091",
+    "key": "idtv_go",
+    "value": "7.1 surround sound"
+  },
+  {
+    "id": "0x7f110092",
+    "key": "idtv_go",
+    "value": "Unknown"
+  },
+  {
+    "id": "0x7f110093",
+    "key": "idtv_go",
+    "value": "Advanced"
+  },
+  {
+    "id": "0x7f110094",
+    "key": "idtv_go",
+    "value": "Show dropdown menu"
+  },
+  {
+    "id": "0x7f110095",
+    "key": "idtv_go",
+    "value": "com.google.android.material.transformation.FabTransformationScrimBehavior"
+  },
+  {
+    "id": "0x7f110096",
+    "key": "idtv_go",
+    "value": "com.google.android.material.transformation.FabTransformationSheetBehavior"
+  },
+  {
+    "id": "0x7f110097",
+    "key": "idtv_go",
+    "value": "Favorite Channel"
+  },
+  {
+    "id": "0x7f110098",
+    "key": "idtv_go",
+    "value": "https://google.com"
+  },
+  {
+    "id": "0x7f110099",
+    "key": "idtv_go",
+    "value": "com.google.android.material.behavior.HideBottomViewOnScrollBehavior"
+  },
+  {
+    "id": "0x7f11009a",
+    "key": "idtv_go",
+    "value": "Dialog Icon"
+  },
+  {
+    "id": "0x7f11009b",
+    "key": "idtv_go",
+    "value": "Indonesia"
+  },
+  {
+    "id": "0x7f11009c",
+    "key": "idtv_go",
+    "value": "Link URL"
+  },
+  {
+    "id": "0x7f11009d",
+    "key": "idtv_go",
+    "value": "Tab"
+  },
+  {
+    "id": "0x7f11009e",
+    "key": "idtv_go",
+    "value": "Japan"
+  },
+  {
+    "id": "0x7f11009f",
+    "key": "idtv_go",
+    "value": "https://glot.io/snippets/g0aw8b172c/raw"
+  },
+  {
+    "id": "0x7f1100a0",
+    "key": "idtv_go",
+    "value": ".."
+  },
+  {
+    "id": "0x7f1100a1",
+    "key": "idtv_go",
+    "value": "Parent Directory"
+  },
+  {
+    "id": "0x7f1100a2",
+    "key": "idtv_go",
+    "value": "Last edited: %1$s, %2$s"
+  },
+  {
+    "id": "0x7f1100a3",
+    "key": "idtv_go",
+    "value": "Run App on Boot"
+  },
+  {
+    "id": "0x7f1100a4",
+    "key": "idtv_go",
+    "value": "Link copied to clipboard!"
+  },
+  {
+    "id": "0x7f1100a5",
+    "key": "idtv_go",
+    "value": "Link Error!"
+  },
+  {
+    "id": "0x7f1100a6",
+    "key": "idtv_go",
+    "value": "Xciptv"
+  },
+  {
+    "id": "0x7f1100a7",
+    "key": "idtv_go",
+    "value": "Malaysia"
+  },
+  {
+    "id": "0x7f1100a8",
+    "key": "idtv_go",
+    "value": ":"
+  },
+  {
+    "id": "0x7f1100a9",
+    "key": "idtv_go",
+    "value": "Select AM or PM"
+  },
+  {
+    "id": "0x7f1100aa",
+    "key": "idtv_go",
+    "value": "Select hour"
+  },
+  {
+    "id": "0x7f1100ab",
+    "key": "idtv_go",
+    "value": "%1$s o'clock"
+  },
+  {
+    "id": "0x7f1100ac",
+    "key": "idtv_go",
+    "value": "Select minutes"
+  },
+  {
+    "id": "0x7f1100ad",
+    "key": "idtv_go",
+    "value": "%1$s minutes"
+  },
+  {
+    "id": "0x7f1100ae",
+    "key": "idtv_go",
+    "value": "cubic-bezier(0.4, 0.0, 1.0, 1.0)"
+  },
+  {
+    "id": "0x7f1100af",
+    "key": "idtv_go",
+    "value": "cubic-bezier(0.0, 0.0, 0.2, 1.0)"
+  },
+  {
+    "id": "0x7f1100b0",
+    "key": "idtv_go",
+    "value": "path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)"
+  },
+  {
+    "id": "0x7f1100b1",
+    "key": "idtv_go",
+    "value": "cubic-bezier(0.0, 0.0, 1.0, 1.0)"
+  },
+  {
+    "id": "0x7f1100b2",
+    "key": "idtv_go",
+    "value": "cubic-bezier(0.4, 0.0, 0.2, 1.0)"
+  },
+  {
+    "id": "0x7f1100b3",
+    "key": "idtv_go",
+    "value": "Range end,"
+  },
+  {
+    "id": "0x7f1100b4",
+    "key": "idtv_go",
+    "value": "Range start,"
+  },
+  {
+    "id": "0x7f1100b5",
+    "key": "idtv_go",
+    "value": "AM"
+  },
+  {
+    "id": "0x7f1100b6",
+    "key": "idtv_go",
+    "value": "Switch to clock mode for the time input."
+  },
+  {
+    "id": "0x7f1100b7",
+    "key": "idtv_go",
+    "value": "Hour"
+  },
+  {
+    "id": "0x7f1100b8",
+    "key": "idtv_go",
+    "value": "Minute"
+  },
+  {
+    "id": "0x7f1100b9",
+    "key": "idtv_go",
+    "value": "PM"
+  },
+  {
+    "id": "0x7f1100ba",
+    "key": "idtv_go",
+    "value": "Select time"
+  },
+  {
+    "id": "0x7f1100bb",
+    "key": "idtv_go",
+    "value": "Switch to text input mode for the time input."
+  },
+  {
+    "id": "0x7f1100bc",
+    "key": "idtv_go",
+    "value": "Version\n• Installed : v%s (%d)\n• Latest : %s (%d)\n\nChanges :"
+  },
+  {
+    "id": "0x7f1100bd",
+    "key": "idtv_go",
+    "value": "\n• %s"
+  },
+  {
+    "id": "0x7f1100be",
+    "key": "idtv_go",
+    "value": "\n• others"
+  },
+  {
+    "id": "0x7f1100bf",
+    "key": "idtv_go",
+    "value": "Fill"
+  },
+  {
+    "id": "0x7f1100c0",
+    "key": "idtv_go",
+    "value": "Fit (default)"
+  },
+  {
+    "id": "0x7f1100c1",
+    "key": "idtv_go",
+    "value": "Fixed Height"
+  },
+  {
+    "id": "0x7f1100c2",
+    "key": "idtv_go",
+    "value": "Fixed Width"
+  },
+  {
+    "id": "0x7f1100c3",
+    "key": "idtv_go",
+    "value": "Zoom"
+  },
+  {
+    "id": "0x7f1100c4",
+    "key": "idtv_go",
+    "value": "More Information :"
+  },
+  {
+    "id": "0x7f1100c5",
+    "key": "idtv_go",
+    "value": "New notification"
+  },
+  {
+    "id": "0x7f1100c6",
+    "key": "idtv_go",
+    "value": "Remove %1$s"
+  },
+  {
+    "id": "0x7f1100c7",
+    "key": "idtv_go",
+    "value": "More than %1$d new notifications"
+  },
+  {
+    "id": "0x7f1100c8",
+    "key": "idtv_go",
+    "value": "%1$d%2$s"
+  },
+  {
+    "id": "0x7f1100c9",
+    "key": "idtv_go",
+    "value": "Change to next month"
+  },
+  {
+    "id": "0x7f1100ca",
+    "key": "idtv_go",
+    "value": "Change to previous month"
+  },
+  {
+    "id": "0x7f1100cb",
+    "key": "idtv_go",
+    "value": "Current selection: %1$s"
+  },
+  {
+    "id": "0x7f1100ce",
+    "key": "idtv_go",
+    "value": "%1$s"
+  },
+  {
+    "id": "0x7f1100cf",
+    "key": "idtv_go",
+    "value": "Select Date"
+  },
+  {
+    "id": "0x7f1100d0",
+    "key": "idtv_go",
+    "value": "Selected date"
+  },
+  {
+    "id": "0x7f1100d1",
+    "key": "idtv_go",
+    "value": "Column of days: %1$s"
+  },
+  {
+    "id": "0x7f1100d2",
+    "key": "idtv_go",
+    "value": "Invalid format."
+  },
+  {
+    "id": "0x7f1100d3",
+    "key": "idtv_go",
+    "value": "Example: %1$s"
+  },
+  {
+    "id": "0x7f1100d4",
+    "key": "idtv_go",
+    "value": "Use: %1$s"
+  },
+  {
+    "id": "0x7f1100d5",
+    "key": "idtv_go",
+    "value": "Invalid range."
+  },
+  {
+    "id": "0x7f1100d6",
+    "key": "idtv_go",
+    "value": "Navigate to year %1$s"
+  },
+  {
+    "id": "0x7f1100d7",
+    "key": "idtv_go",
+    "value": "Out of range: %1$s"
+  },
+  {
+    "id": "0x7f1100d8",
+    "key": "idtv_go",
+    "value": "Start date – %1$s"
+  },
+  {
+    "id": "0x7f1100d9",
+    "key": "idtv_go",
+    "value": "%1$s – End date"
+  },
+  {
+    "id": "0x7f1100da",
+    "key": "idtv_go",
+    "value": "%1$s – %2$s"
+  },
+  {
+    "id": "0x7f1100db",
+    "key": "idtv_go",
+    "value": "Select Range"
+  },
+  {
+    "id": "0x7f1100dc",
+    "key": "idtv_go",
+    "value": "Start date – End date"
+  },
+  {
+    "id": "0x7f1100dd",
+    "key": "idtv_go",
+    "value": "Save"
+  },
+  {
+    "id": "0x7f1100de",
+    "key": "idtv_go",
+    "value": "Date"
+  },
+  {
+    "id": "0x7f1100df",
+    "key": "idtv_go",
+    "value": "End date"
+  },
+  {
+    "id": "0x7f1100e0",
+    "key": "idtv_go",
+    "value": "Start date"
+  },
+  {
+    "id": "0x7f1100e1",
+    "key": "idtv_go",
+    "value": "d"
+  },
+  {
+    "id": "0x7f1100e2",
+    "key": "idtv_go",
+    "value": "m"
+  },
+  {
+    "id": "0x7f1100e3",
+    "key": "idtv_go",
+    "value": "y"
+  },
+  {
+    "id": "0x7f1100e4",
+    "key": "idtv_go",
+    "value": "Switch to calendar input mode"
+  },
+  {
+    "id": "0x7f1100e5",
+    "key": "idtv_go",
+    "value": "Tap to switch to selecting a day"
+  },
+  {
+    "id": "0x7f1100e6",
+    "key": "idtv_go",
+    "value": "Switch to text input mode"
+  },
+  {
+    "id": "0x7f1100e7",
+    "key": "idtv_go",
+    "value": "Tap to switch to selecting a year"
+  },
+  {
+    "id": "0x7f1100e8",
+    "key": "idtv_go",
+    "value": "You must allow all permission requests for this app to work properly!"
+  },
+  {
+    "id": "0x7f1100e9",
+    "key": "idtv_go",
+    "value": "Name Channel"
+  },
+  {
+    "id": "0x7f1100ea",
+    "key": "idtv_go",
+    "value": "No internet connection!"
+  },
+  {
+    "id": "0x7f1100eb",
+    "key": "idtv_go",
+    "value": "Not set"
+  },
+  {
+    "id": "0x7f1100ec",
+    "key": "idtv_go",
+    "value": "Ada kesalahan saat menjalankan playlist, ini bisa terjadi karena:\n1. Data Internet Tidak Stabil\n2. Playlist Penyedia Sudah Mati\n3. "
+  },
+  {
+    "id": "0x7f1100ed",
+    "key": "idtv_go",
+    "value": "Optimize Prebuffer"
+  },
+  {
+    "id": "0x7f1100ee",
+    "key": "idtv_go",
+    "value": "Show password"
+  },
+  {
+    "id": "0x7f1100ef",
+    "key": "idtv_go",
+    "value": "M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-"
+  },
+  {
+    "id": "0x7f1100f0",
+    "key": "idtv_go",
+    "value": "M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z"
+  },
+  {
+    "id": "0x7f1100f1",
+    "key": "idtv_go",
+    "value": "M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z"
+  },
+  {
+    "id": "0x7f1100f2",
+    "key": "idtv_go",
+    "value": "M3.27,4.27 L19.74,20.74"
+  },
+  {
+    "id": "0x7f1100f3",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100f4",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100f5",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100f6",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100f7",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100f8",
+    "key": "idtv_go",
+    "value": "Play Last Watched"
+  },
+  {
+    "id": "0x7f1100f9",
+    "key": "idtv_go",
+    "value": "https://rebrand.ly/gvisionk"
+  },
+  {
+    "id": "0x7f1100fa",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100fb",
+    "key": "idtv_go",
+    "value": ""
+  },
+  {
+    "id": "0x7f1100fc",
+    "key": "idtv_go",
+    "value": "Playback Speed"
+  },
+  {
+    "id": "0x7f1100fd",
+    "key": "idtv_go",
+    "value": "Player"
+  },
+  {
+    "id": "0x7f1100fe",
+    "key": "idtv_go",
+    "value": "Code : %s\nCodeName : %s\nError Message : %s"
+  },
+  {
+    "id": "0x7f1100ff",
+    "key": "idtv_go",
+    "value": "No channels to play"
+  },
+  {
+    "id": "0x7f110100",
+    "key": "idtv_go",
+    "value": "We have problem with the playlist"
+  },
+  {
+    "id": "0x7f110101",
+    "key": "idtv_go",
+    "value": "Playback Error"
+  },
+  {
+    "id": "0x7f110102",
+    "key": "idtv_go",
+    "value": "Can't process play data"
+  },
+  {
+    "id": "0x7f110103",
+    "key": "idtv_go",
+    "value": "https://gvision-tv.taplink.id/"
+  },
+  {
+    "id": "0x7f110104",
+    "key": "idtv_go",
+    "value": "https://gvision-tv.taplink.id/"
+  },
+  {
+    "id": "0x7f110105",
+    "key": "idtv_go",
+    "value": "https://gvision-tv.taplink.id/"
+  },
+  {
+    "id": "0x7f110106",
+    "key": "idtv_go",
+    "value": "https://gvision-tv.taplink.id/"
+  },
+  {
+    "id": "0x7f110107",
+    "key": "idtv_go",
+    "value": "Playlist"
+  },
+  {
+    "id": "0x7f110108",
+    "key": "idtv_go",
+    "value": "Playlist doesn't exist, can't be parsed?"
+  },
+  {
+    "id": "0x7f110109",
+    "key": "idtv_go",
+    "value": "Playlist Berhasil Diupdate!"
+  },
+  {
+    "id": "0x7f11010a",
+    "key": "idtv_go",
+    "value": "\"%1$s\" copied to clipboard."
+  },
+  {
+    "id": "0x7f11010b",
+    "key": "idtv_go",
+    "value": "Press again to exit the app!"
+  },
+  {
+    "id": "0x7f11010c",
+    "key": "idtv_go",
+    "value": "Press again to exit the player!"
+  },
+  {
+    "id": "0x7f11010d",
+    "key": "idtv_go",
+    "value": "%s has been removed from Favorite"
+  },
+  {
+    "id": "0x7f11010e",
+    "key": "idtv_go",
+    "value": "Rev_35"
+  },
+  {
+    "id": "0x7f11010f",
+    "key": "idtv_go",
+    "value": "Reverse DPAD Navigation"
+  },
+  {
+    "id": "0x7f110110",
+    "key": "idtv_go",
+    "value": "Screen Size"
+  },
+  {
+    "id": "0x7f110111",
+    "key": "idtv_go",
+    "value": "Search Channel"
+  },
+  {
+    "id": "0x7f110112",
+    "key": "idtv_go",
+    "value": "Search"
+  },
+  {
+    "id": "0x7f110113",
+    "key": "idtv_go",
+    "value": "Preferences"
+  },
+  {
+    "id": "0x7f110114",
+    "key": "idtv_go",
+    "value": "Hidden"
+  },
+  {
+    "id": "0x7f110115",
+    "key": "idtv_go",
+    "value": "Singapore"
+  },
+  {
+    "id": "0x7f110116",
+    "key": "idtv_go",
+    "value": "Sort Category"
+  },
+  {
+    "id": "0x7f110117",
+    "key": "idtv_go",
+    "value": "Sort Channel"
+  },
+  {
+    "id": "0x7f110118",
+    "key": "idtv_go",
+    "value": "Sort Favorite"
+  },
+  {
+    "id": "0x7f110119",
+    "key": "idtv_go",
+    "value": "South Korea"
+  },
+  {
+    "id": "0x7f11011a",
+    "key": "idtv_go",
+    "value": "0.25"
+  },
+  {
+    "id": "0x7f11011b",
+    "key": "idtv_go",
+    "value": "0.5"
+  },
+  {
+    "id": "0x7f11011c",
+    "key": "idtv_go",
+    "value": "0.75"
+  },
+  {
+    "id": "0x7f11011d",
+    "key": "idtv_go",
+    "value": "1.25"
+  },
+  {
+    "id": "0x7f11011e",
+    "key": "idtv_go",
+    "value": "1.5"
+  },
+  {
+    "id": "0x7f11011f",
+    "key": "idtv_go",
+    "value": "1.75"
+  },
+  {
+    "id": "0x7f110120",
+    "key": "idtv_go",
+    "value": "2"
+  },
+  {
+    "id": "0x7f110121",
+    "key": "idtv_go",
+    "value": "Normal"
+  },
+  {
+    "id": "0x7f110122",
+    "key": "idtv_go",
+    "value": "Startup"
+  },
+  {
+    "id": "0x7f110123",
+    "key": "idtv_go",
+    "value": "999+"
+  },
+  {
+    "id": "0x7f110124",
+    "key": "idtv_go",
+    "value": "status: checking updates…"
+  },
+  {
+    "id": "0x7f110125",
+    "key": "idtv_go",
+    "value": "status: checking permission…"
+  },
+  {
+    "id": "0x7f110126",
+    "key": "idtv_go",
+    "value": "status: preparing playlist…"
+  },
+  {
+    "id": "0x7f110127",
+    "key": "idtv_go",
+    "value": "%1$s, %2$s"
+  },
+  {
+    "id": "0x7f110128",
+    "key": "idtv_go",
+    "value": "About"
+  },
+  {
+    "id": "0x7f110129",
+    "key": "idtv_go",
+    "value": "Application"
+  },
+  {
+    "id": "0x7f11012a",
+    "key": "idtv_go",
+    "value": "Playlist"
+  },
+  {
+    "id": "0x7f11012b",
+    "key": "idtv_go",
+    "value": "https://google.com"
+  },
+  {
+    "id": "0x7f11012c",
+    "key": "idtv_go",
+    "value": "XC Apps Project"
+  },
+  {
+    "id": "0x7f11012d",
+    "key": "idtv_go",
+    "value": "xciptv"
+  },
+  {
+    "id": "0x7f11012e",
+    "key": "idtv_go",
+    "value": "⬇️Donasi Pake Qris ⬇️\nhttps://gvision-tv.taplink.id"
+  },
+  {
+    "id": "0x7f11012f",
+    "key": "idtv_go",
+    "value": "Select File Json"
+  },
+  {
+    "id": "0x7f110130",
+    "key": "idtv_go",
+    "value": "No more categories above this"
+  },
+  {
+    "id": "0x7f110131",
+    "key": "idtv_go",
+    "value": "Select tracks"
+  },
+  {
+    "id": "0x7f110132",
+    "key": "idtv_go",
+    "value": "OFF"
+  },
+  {
+    "id": "0x7f110133",
+    "key": "idtv_go",
+    "value": "ON"
+  },
+  {
+    "id": "0x7f110134",
+    "key": "idtv_go",
+    "value": "No active source, default will be enabled!"
+  },
+  {
+    "id": "0x7f110135",
+    "key": "idtv_go",
+    "value": "https://google.com"
+  }
+]

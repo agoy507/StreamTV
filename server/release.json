@@ -1,0 +1,14 @@
+{
+  "appName": "@tv",
+  "versionCode": 100,
+  "versionName": "3.1",
+  "downloadUrl": "https://stream.agoy507.my.id/attv.apk",
+  "downloadUrlKitKat": "https://stream.agoy507.my.id/attv_kitkat.apk",
+  "changelog": [
+    "Rebranding resmi aplikasi menjadi @tv",
+    "Modern UI Base V3 dengan Dark Cinematic Theme",
+    "Bypass login code & direct load 6 playlists",
+    "Koneksi server https://stream.agoy507.my.id",
+    "Tersedia varian khusus Android 4.4 KitKat (com.agoy507.tvkitkat)"
+  ]
+}

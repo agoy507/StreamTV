@@ -1,0 +1,27 @@
+{
+  "name": "attv-windows",
+  "productName": "@tv",
+  "version": "1.0.0",
+  "description": "@tv IPTV Streaming Client for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/security_and_kitkat.test.js",
+    "pack": "electron-packager . \"@tv\" --platform=win32 --arch=x64 --out=../release/windows --overwrite --icon=assets/icon.ico --ignore=\"^/(tests|python_proxy/build|python_proxy/dist)\""
+  },
+  "keywords": [
+    "iptv",
+    "streaming",
+    "attv"
+  ],
+  "author": "Agoy507",
+  "license": "MIT",
+  "dependencies": {
+    "hls.js": "^1.5.17",
+    "shaka-player": "^5.3.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-packager": "^17.1.2"
+  }
+}

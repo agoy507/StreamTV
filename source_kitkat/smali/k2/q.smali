@@ -1,0 +1,63 @@
+.class public final synthetic Lk2/q;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ll4/n$a;
+
+
+# instance fields
+.field public final synthetic f:I
+
+.field public final synthetic g:Lk2/c0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lk2/c0;I)V
+    .locals 0
+
+    iput p2, p0, Lk2/q;->f:I
+
+    iput-object p1, p0, Lk2/q;->g:Lk2/c0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Ljava/lang/Object;)V
+    .locals 2
+
+    iget v0, p0, Lk2/q;->f:I
+
+    iget-object v1, p0, Lk2/q;->g:Lk2/c0;
+
+    packed-switch v0, :pswitch_data_0
+
+    goto :goto_0
+
+    :pswitch_0
+    check-cast p1, Lk2/b1$b;
+
+    iget-object v0, v1, Lk2/c0;->C:Lk2/p0;
+
+    invoke-interface {p1, v0}, Lk2/b1$b;->V(Lk2/p0;)V
+
+    return-void
+
+    :goto_0
+    check-cast p1, Lk2/b1$b;
+
+    iget-object v0, v1, Lk2/c0;->B:Lk2/b1$a;
+
+    invoke-interface {p1, v0}, Lk2/b1$b;->z(Lk2/b1$a;)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

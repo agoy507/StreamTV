@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/custom_control" android:tag="layout/custom_control_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/button_exit" android:layout_marginTop="8.0dp" android:layout_marginEnd="@dimen/player_info_margin_start" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_player_close" style="@style/ImageButtonClose" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_control_left" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <ImageButton android:id="@id/button_volume" app:srcCompat="@drawable/ic_volume_on" style="@style/ImageButtonControl" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_control" android:nextFocusUp="@id/rv_channels" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <ImageButton android:id="@id/button_previous" app:srcCompat="@drawable/ic_player_previous" style="@style/ImageButtonControl" />
+        <ImageButton android:id="@id/button_rewind" android:visibility="gone" app:srcCompat="@drawable/ic_player_rewind" style="@style/ImageButtonControl" />
+        <ImageButton android:id="@id/exo_play" app:srcCompat="@drawable/ic_player_play" style="@style/ImageButtonControl" />
+        <ImageButton android:id="@id/exo_pause" app:srcCompat="@drawable/ic_player_pause" style="@style/ImageButtonControl" />
+        <ImageButton android:id="@id/button_forward" android:visibility="gone" app:srcCompat="@drawable/ic_player_forward" style="@style/ImageButtonControl" />
+        <ImageButton android:id="@id/button_next" app:srcCompat="@drawable/ic_player_next" style="@style/ImageButtonControl" />
+    </LinearLayout>
+    <View android:id="@id/spacer_control" android:background="@drawable/view_control_background" android:focusable="false" android:clickable="false" android:layout_width="0.0dp" android:layout_height="@dimen/btn_control_size" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/track_selection" app:layout_constraintStart_toEndOf="@id/layout_control" />
+    <ImageButton android:id="@id/track_selection" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/screen_mode" app:srcCompat="@drawable/ic_track_selector" style="@style/ImageButtonControl" />
+    <ImageButton android:id="@id/screen_mode" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/button_lock" app:srcCompat="@drawable/ic_settings" style="@style/ImageButtonControl" />
+    <ImageButton android:id="@id/button_lock" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:srcCompat="@drawable/ic_lock_open" style="@style/ImageButtonControl" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_seekbar" android:background="@drawable/view_control_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/layout_control">
+        <TextView android:textSize="14.0sp" android:textColor="#ffbebebe" android:id="@id/exo_position" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+        <View android:id="@id/exo_progress_placeholder" android:layout_width="0.0dp" android:layout_height="26.0dp" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0sp" android:textColor="#ffbebebe" android:id="@id/exo_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    </LinearLayout>
+    <com.h6ah4i.android.widget.verticalseekbar.VerticalSeekBarWrapper android:id="@id/volume_layout" android:background="@drawable/button_control_background" android:visibility="gone" android:nextFocusRight="@id/button_volume" android:layout_width="@dimen/btn_control_size" android:layout_height="180.0dp" android:layout_marginBottom="10.0dp" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toTopOf="@id/layout_seekbar" app:layout_constraintStart_toStartOf="parent">
+        <com.h6ah4i.android.widget.verticalseekbar.VerticalSeekBar android:id="@id/volume_seek" android:layout_width="0.0dp" android:layout_height="0.0dp" app:seekBarRotation="CW270" />
+    </com.h6ah4i.android.widget.verticalseekbar.VerticalSeekBarWrapper>
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rv_channels" android:nextFocusDown="@id/layout_control" android:background="@android:color/transparent" android:visibility="gone" android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="110.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toTopOf="@id/layout_seekbar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

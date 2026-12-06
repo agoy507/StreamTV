@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Allow direct file access if file exists
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Rewrite /kitkat to /kitkat.php
+    RewriteRule ^kitkat/?$ kitkat.php [L,QSA]
+
+    # Rewrite /proxy/(.*) to /proxy.php?url=$1
+    RewriteRule ^proxy/(.*)$ proxy.php?url=$1 [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Headers "*"
+    Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+</IfModule>

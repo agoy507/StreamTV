@@ -1,0 +1,38 @@
+.class public final Lw9/d$b;
+.super Lw9/d;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lw9/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "b"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const/16 v0, 0x88
+
+    invoke-direct {p0, v0}, Lw9/d;-><init>(I)V
+
+    new-instance v0, Ll9/h;
+
+    const/16 v1, 0x80
+
+    invoke-direct {v0, v1}, Ll9/h;-><init>(I)V
+
+    new-instance v0, Ll9/h;
+
+    const/16 v1, 0x100
+
+    invoke-direct {v0, v1}, Ll9/h;-><init>(I)V
+
+    return-void
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/item_channel_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/layout_channel" android:tag="binding_1" android:background="@drawable/button_channel" android:padding="3.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="120.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/image_logo" android:padding="3.0dp" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:scaleType="fitCenter" android:layout_weight="1.0" app:srcCompat="@drawable/ic_no_logo" />
+        <bayustecu.gvision.v3.extra.ScrollTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@android:color/primary_text_dark_nodisable" android:ellipsize="marquee" android:id="@id/text_channel" android:tag="binding_2" android:background="@drawable/text_channel" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:fontFamily="@font/default_font" android:textAlignment="center" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</FrameLayout>

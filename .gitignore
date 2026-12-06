@@ -1,0 +1,58 @@
+# Keystores & signing secrets (NEVER commit)
+keystore/
+*.jks
+*.keystore
+
+# Large release packages, archives & raw reverse-engineering dumps (exceeds GitHub 100 MB limit)
+release/*
+!release/attv.apk
+!release/attv_kitkat.apk
+archive/
+decrypted_dex/
+extracted_src/
+source_gvision_os4/
+source_os4_unpacked/
+Gvision Kitkat TV (Khusus OS4).apk
+unpacked_base.apk
+
+# Apktool build artifacts & backup manifests
+source_v3/build/
+source_kitkat/build/
+source_os4_nores/build/
+*.bak
+*.test
+
+# Windows Electron dependencies & compiled proxy binaries
+source_windows/node_modules/
+source_windows/python_proxy/build/
+source_windows/python_proxy/dist/
+source_windows/python_proxy/__pycache__/
+source_windows/python_proxy/proxy_server.exe
+
+# Python Player large binaries (ffplay.exe is >200 MB), caches & build artifacts
+python_player/ffplay.exe
+python_player/build/
+python_player/dist/
+python_player/tv_python/
+python_player/.cache_logos/
+python_player/__pycache__/
+python_player/*_check.png
+
+# Server runtime cache files
+server/kitkat_cache.m3u
+server/kitkat_cache_direct.m3u
+
+# Tools scratch / third-party reference dumps
+tools/check_qris.jpg
+tools/check_img*.png
+tools/check_img*.jpg
+tools/check_icon.jpg
+tools/check_resources.arsc
+tools/orig_resources.arsc
+
+# General OS / Python / IDE artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

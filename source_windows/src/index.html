@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@tv</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="hls.min.js"></script>
+  <script src="shaka-player.compiled.js"></script>
+</head>
+<body>
+  <!-- Custom Window Titlebar (Drag Region) -->
+  <header id="titlebar">
+    <div class="drag-region">
+      <div class="brand">
+        <img src="../assets/icon.png" alt="@tv Logo" class="brand-icon">
+        <span class="brand-text">@tv</span>
+        <span class="brand-tag">WINDOWS</span>
+      </div>
+    </div>
+
+    <!-- Server Source Selector (Persis seperti Spinner di Android App) -->
+    <div class="source-picker-container">
+      <div class="source-pill">
+        <svg class="source-icon" viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>
+        <select id="main-source-select" class="source-select" title="Pilih Sumber Playlist Server">
+          <option value="https://stream.agoy507.my.id/1_live_tv_new.m3u">Live TV Utama</option>
+          <option value="https://stream.agoy507.my.id/2_live_tv.m3u">Live TV Lengkap</option>
+          <option value="https://stream.agoy507.my.id/3_live_event_auto.m3u">Live Event Auto</option>
+          <option value="https://stream.agoy507.my.id/4_live_event_manual.m3u">Live Event Manual</option>
+          <option value="https://stream.agoy507.my.id/5_sports.m3u">Sports</option>
+          <option value="https://stream.agoy507.my.id/6_radio.m3u">Radio</option>
+          <option value="https://stream.agoy507.my.id/kitkat.php?direct=1">KitKat Live TV (Non-DRM)</option>
+        </select>
+        <svg class="dropdown-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+      </div>
+    </div>
+
+    <!-- Quick Stats & Search -->
+    <div class="top-center">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" id="search-input" placeholder="Cari siaran... (Tekan /)">
+        <button id="clear-search" class="icon-btn" title="Hapus pencarian" style="display:none;">✕</button>
+      </div>
+      <div id="clock" class="digital-clock">00:00 WIB  01/01/2026</div>
+    </div>
+
+    <!-- Actions & Window Controls -->
+    <div class="top-actions">
+      <button id="btn-refresh" class="icon-btn" title="Refresh Playlist">
+        <svg viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      </button>
+      <button id="btn-settings" class="icon-btn" title="Pengaturan Server">
+        <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+      </button>
+      <div class="window-controls">
+        <button id="win-min" class="win-btn" title="Minimize">−</button>
+        <button id="win-max" class="win-btn" title="Maximize">▢</button>
+        <button id="win-close" class="win-btn close" title="Tutup">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main id="app-container">
+    <!-- Left Sidebar: Categories (Top) + Integrated Player (Bottom) -->
+    <aside id="sidebar">
+      <div class="sidebar-categories">
+        <div class="sidebar-header">
+          <span>KATEGORI SIARAN</span>
+        </div>
+        <ul id="category-list" class="category-menu">
+          <!-- Dynamically populated -->
+        </ul>
+      </div>
+
+      <!-- Integrated Small Player (Sudut Kiri Bawah - Persis seperti Versi Python) -->
+      <div id="integrated-player-panel" class="integrated-player">
+        <div id="player-header-bar" class="player-header-bar">
+          <div class="p-header-left">
+            <span id="player-live-badge" class="badge-live-dot">• LIVE</span>
+            <span id="player-channel-name" class="p-channel-name" title="Siap Memutar">📺 Siap Memutar</span>
+          </div>
+          <div class="p-header-actions">
+            <button id="btn-player-stop" class="p-btn-action stop-btn" title="Hentikan Pemutaran">⏹</button>
+            <button id="btn-player-fs" class="p-btn-action fs-btn" title="Layar Penuh (F / Double-Klik)">⛶</button>
+          </div>
+        </div>
+
+        <div id="video-surface-wrapper" class="video-surface-wrapper">
+          <video id="video-player" playsinline></video>
+          
+          <!-- Standby Placeholder Widget -->
+          <div id="player-placeholder" class="player-placeholder">
+            <span class="placeholder-icon">📺</span>
+            <span class="placeholder-title">1-Klik siaran untuk memutar</span>
+            <span class="placeholder-sub">Double-klik layar / tekan 'F' -> Fullscreen</span>
+          </div>
+
+          <!-- Loading Spinner -->
+          <div id="player-loader" class="player-loader hidden">
+            <div class="spinner"></div>
+            <span>Memuat aliran siaran...</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Channels Section -->
+    <section id="content">
+      <div class="content-header">
+        <div class="content-title-row">
+          <h2 id="current-category-title">Semua Siaran</h2>
+          <span id="channel-count" class="count-badge">0 Saluran</span>
+        </div>
+        <div class="content-tip">
+          <span>💡 1-Klik pada kartu siaran untuk langsung memutar di layar kecil kiri</span>
+        </div>
+      </div>
+      <div id="channel-grid" class="channel-grid" tabindex="0">
+        <!-- Channel cards rendered here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Footer Bar (Persis seperti Versi Python) -->
+  <footer id="footer-bar">
+    <div class="footer-left">
+      <button id="btn-footer-prev" class="footer-btn">⏮ Sebelumnya</button>
+      <button id="btn-footer-next" class="footer-btn">Berikutnya ⏭</button>
+      <button id="btn-footer-stop" class="footer-btn footer-btn-stop">⏹ Berhenti</button>
+    </div>
+    <div class="footer-center">
+      <span id="footer-status" class="footer-status-text">Siap. Pilih saluran siaran dengan 1-klik untuk mulai menonton.</span>
+    </div>
+    <div class="footer-right">
+      <button id="btn-footer-fs" class="footer-btn footer-btn-fs">⛶ Layar Penuh (F)</button>
+    </div>
+  </footer>
+
+  <!-- Floating Minimal Fullscreen OSD Bar (Muncul hanya saat Layar Penuh) -->
+  <div id="fullscreen-osd-bar" class="fullscreen-osd osd-hidden">
+    <div class="fs-osd-left">
+      <span class="badge-live-dot">• LIVE</span>
+      <span id="fs-channel-title" class="fs-channel-title">Nama Siaran</span>
+      <span id="fs-category-badge" class="fs-cat-badge">LIVE EVENT</span>
+    </div>
+    <div class="fs-osd-center">
+      <button id="fs-btn-prev" class="fs-ctrl-btn" title="Saluran Sebelumnya (Panah Kiri)">⏮</button>
+      <button id="fs-btn-play-pause" class="fs-ctrl-btn main-ctrl" title="Putar/Jeda (Spasi)">
+        <svg class="fs-icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="fs-icon-pause hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+      </button>
+      <button id="fs-btn-next" class="fs-ctrl-btn" title="Saluran Berikutnya (Panah Kanan)">⏭</button>
+      <div class="fs-volume-wrap">
+        <button id="fs-btn-mute" class="fs-ctrl-btn" title="Mute (M)">
+          <svg class="fs-icon-vol" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+          <svg class="fs-icon-mute hidden" viewBox="0 0 24 24"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27l4.73 4.73H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+        </button>
+        <input type="range" id="fs-volume-slider" min="0" max="1" step="0.05" value="1">
+      </div>
+      <button id="fs-btn-aspect" class="fs-ctrl-btn text-mode" title="Rasio Layar">FIT</button>
+    </div>
+    <div class="fs-osd-right">
+      <button id="fs-btn-exit" class="fs-exit-btn">🗗 Layar Normal (Esc / Double-Klik)</button>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settings-modal" class="modal-backdrop hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Pengaturan Server @tv</h3>
+        <button id="btn-close-modal" class="icon-btn">✕</button>
+      </div>
+      <div class="modal-body">
+        <label for="server-preset-select">Pilih Server Playlist @tv:</label>
+        <select id="server-preset-select" class="form-select">
+          <option value="https://stream.agoy507.my.id/1_live_tv_new.m3u">Live TV Utama (Harian - Rekomendasi)</option>
+          <option value="https://stream.agoy507.my.id/2_live_tv.m3u">Live TV Lengkap (900+ Saluran)</option>
+          <option value="https://stream.agoy507.my.id/3_live_event_auto.m3u">Live Event Auto (Jadwal Pertandingan Otomatis)</option>
+          <option value="https://stream.agoy507.my.id/4_live_event_manual.m3u">Live Event Manual (Match & Tournament)</option>
+          <option value="https://stream.agoy507.my.id/5_sports.m3u">Sports Khusus (250+ Saluran Olahraga)</option>
+          <option value="https://stream.agoy507.my.id/6_radio.m3u">Radio Visual & Audio (400+ Saluran)</option>
+          <option value="https://stream.agoy507.my.id/kitkat.php?direct=1">KitKat Live TV (Non-DRM / Auto-Update)</option>
+          <option value="custom">-- Masukkan URL Kustom --</option>
+        </select>
+
+        <label for="input-server-url" style="margin-top: 14px;">URL Playlist M3U:</label>
+        <input type="text" id="input-server-url" placeholder="https://stream.agoy507.my.id/1_live_tv_new.m3u">
+        <small class="tip">Playlist otomatis diunduh dan diperbarui dari server setiap kali aplikasi dibuka atau tombol Refresh diklik.</small>
+
+        <div class="checkbox-container" style="margin-top: 14px;">
+          <input type="checkbox" id="chk-auto-sync" checked>
+          <label for="chk-auto-sync">Auto Update berkala di latar belakang (setiap 15 menit)</label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-reset-default" class="btn btn-secondary">Reset ke Server Utama</button>
+        <button id="btn-save-settings" class="btn btn-primary">Simpan & Perbarui Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="playlist_utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

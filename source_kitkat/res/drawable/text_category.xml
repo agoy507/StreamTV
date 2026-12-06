@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/btn_background_padding" android:top="@dimen/btn_background_padding" android:right="@dimen/btn_background_padding" android:bottom="@dimen/btn_background_padding">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/color_gray" />
+            <corners android:radius="@dimen/btn_category_corner_radius" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/color_text_category" android:ellipsize="marquee" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/cat_size_height" android:singleLine="true" android:spinnerMode="dialog" android:textAllCaps="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />
